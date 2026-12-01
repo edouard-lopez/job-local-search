@@ -2,6 +2,15 @@
 
 Journal de la recherche : une section par mise à jour, de la plus récente à la plus ancienne.
 
+## Mise à jour du 01/12/2026
+
+- **4 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), sans mention d'expiration. Toutes **conservées**, aucune retirée. Salaires inchangés (Epsyl : **35-47 k€**) ; aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).
+- Recherche web ([France Travail](https://candidat.francetravail.fr/offres/recherche), [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-pyrenees-atlantiques)) : pistes à Bayonne, Anglet et Tarnos non lues ou non datées, donc **non ajoutées**.
+
+```diff
+# aucune offre ajoutée ni retirée
+```
+
 ## Mise à jour du 30/11/2026
 
 - **4 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), sans mention d'expiration. Toutes **conservées**, aucune retirée. Salaires inchangés ; aucun salaire écrit pour Hoist Group.
