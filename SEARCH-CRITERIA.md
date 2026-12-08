@@ -17,13 +17,22 @@ Ce fichier pilote le workflow « Mettre à jour les offres ». Modifie-le, puis 
 
 ## Zones
 
-Domicile : Orx (40). Trajet max : 30-40 min en voiture.
+Pour chaque zone limite les trajets à :
 
-- MACS (Maremne Adour Côte Sud) : toutes les communes
-- Seignanx : toutes les communes
-- Bayonne et communes limitrophes
-- Saint-Pierre-d'Irube et communes limitrophes
-- Zone séparée, sans limite de trajet : autour de Lasseube (Pau, Oloron)
+- 30-40 min en voiture ou transport en commun ;
+- 30-40 min à vélo.
+
+Zone prioritaire, [autour du domicile Orx](./data/orx-isochrone-30min.geojson) (40):
+
+- Communauté de communes MACS (Maremne Adour Côte Sud) : toutes les communes ;
+- Communauté de communes du Seignanx : toutes les communes ;
+- Bayonne et communes limitrophes ;
+- Saint-Pierre-d'Irube et communes limitrophes ;
+
+Zone secondaire,
+
+- centrée sur Lasseube (cf. [carte des zones](./data/lasseube-isochrone-35min.geojson).
+- centrée sur la gare de Bordeaux
 
 ## Employeurs
 
@@ -35,15 +44,21 @@ Tous : CDI, CDD (avec durée), freelance, intérim, alternance, fonction publiqu
 
 ## Sources
 
-- hellowork.com, emploi-territorial.fr, choisirleservicepublic.gouv.fr
-- Pages recrutement des mairies : voir `data/sources-mairies.md`
+- Secteur public :
+  - [emploi-territorial.fr](https://www.emploi-territorial.fr) ;
+  - [choisirleservicepublic.gouv.fr](https://www.choisirleservicepublic.gouv.fr) ;
+  - Pages recrutement des mairies : voir `data/sources-mairies.md` ;
+- Secteur privé :
+  - [jobs.makesense.org](https://jobs.makesense.org) ;
+  - [welcometothejungle.com](https://www.welcometothejungle.com) ;
+  - [hellowork.com](https://www.hellowork.com).
 
 ## Règles
 
 - Ne garder que des annonces réellement lues, encore ouvertes, avec leur lien.
 - Ne jamais inventer un email, un téléphone ou une offre : laisser vide.
 - Mission résumée en 250 mots max, en français.
-- Champ `salaire` : seulement s'il est écrit dans l'annonce, sinon l'omettre. Format : `{"min": 38, "max": 45, "brut": true}`, en k€ par an (convertir un salaire mensuel × 12). `brut` vaut false si l'annonce donne du net ou ne précise pas.
+- Champ `salaire` (parfois appelé « rémunération ») : seulement s'il est écrit dans l'annonce, sinon l'omettre. Format : `{"min": 38, "max": 45, "brut": true}`, en k€ par an (convertir un salaire mensuel × 12). `brut` vaut false si l'annonce donne du net ou ne précise pas.
 
 ## Journal des mises à jour
 
