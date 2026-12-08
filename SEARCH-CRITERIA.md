@@ -17,22 +17,17 @@ Ce fichier pilote le workflow « Mettre à jour les offres ». Modifie-le, puis 
 
 ## Zones
 
-Pour chaque zone limite les trajets à :
+Cherche dans **chacune** des trois zones ci-dessous, à chaque passage. Le champ `zone` de l'offre prend la valeur entre crochets.
 
-- 30-40 min en voiture ou transport en commun ;
-- 30-40 min à vélo.
+1. **Zone prioritaire, autour du domicile à Orx (40)** : jusqu'à 40 min en voiture ou à vélo. Isochrones : [voiture 30 min](./data/orx-isochrone-voiture-30min.geojson), [vélo 20 et 40 min](./data/orx-isochrone-velo-40min.geojson).
+   - [MACS] Communauté de communes Maremne Adour Côte Sud : toutes les communes (Capbreton, Hossegor, Soustons, Saint-Vincent-de-Tyrosse, Seignosse, Labenne…) ;
+   - [Seignanx] Communauté de communes du Seignanx : toutes les communes (Tarnos, Ondres, Saint-Martin-de-Seignanx…) ;
+   - [Bayonne] Bayonne et ses communes limitrophes (Anglet, Biarritz, Boucau…) ;
+   - [Saint-Pierre-d'Irube] Saint-Pierre-d'Irube et ses communes limitrophes.
+2. **[Lasseube] Zone secondaire autour de Lasseube (64)** : jusqu'à 30-40 min en voiture, donc Pau, Oloron-Sainte-Marie et leurs agglomérations. Isochrone : [voiture 30 min](./data/lasseube-isochrone-voiture-30min.geojson).
+3. **[Bordeaux] Zone secondaire autour de la gare Saint-Jean de Bordeaux (33)** : Bordeaux et les communes de Bordeaux Métropole joignables en 30-40 min à vélo ou en transport en commun depuis la gare (Bègles, Talence, Mérignac, Pessac, Floirac…). Isochrone : [vélo 30 min](./data/bordeaux-gare-isochrone-velo-30min.geojson).
 
-Zone prioritaire, [autour du domicile Orx](./data/orx-isochrone-30min.geojson) (40):
-
-- Communauté de communes MACS (Maremne Adour Côte Sud) : toutes les communes ;
-- Communauté de communes du Seignanx : toutes les communes ;
-- Bayonne et communes limitrophes ;
-- Saint-Pierre-d'Irube et communes limitrophes ;
-
-Zone secondaire,
-
-- centrée sur Lasseube (cf. [carte des zones](./data/lasseube-isochrone-35min.geojson).
-- centrée sur la gare de Bordeaux
+Les isochrones sont indicatives : l'application filtre déjà les offres par zone de trajet. **En cas de doute sur la distance, garde l'offre** et note le doute dans `geo_precision`. N'écarte une offre pour la distance que si elle est clairement hors des trois zones (par exemple Mont-de-Marsan, Toulouse ou Arcachon).
 
 ## Employeurs
 
@@ -57,9 +52,12 @@ Tous : CDI, CDD (avec durée), freelance, intérim, alternance, fonction publiqu
 
 - Ne garder que des annonces réellement lues, encore ouvertes, avec leur lien.
 - Ne jamais inventer un email, un téléphone ou une offre : laisser vide.
-- Mission résumée en 250 mots max, en français.
+- Mission résumée en 250 mots max, en français, sans le salaire (il a son propre champ).
+- Intitulé du poste sans la mention « H/F ».
 - Champ `salaire` (parfois appelé « rémunération ») : seulement s'il est écrit dans l'annonce, sinon l'omettre. Format : `{"min": 38, "max": 45, "brut": true}`, en k€ par an (convertir un salaire mensuel × 12). `brut` vaut false si l'annonce donne du net ou ne précise pas.
 
 ## Journal des mises à jour
 
-`data/mises-a-jour.md` garde une section `## Mise à jour du JJ/MM/AAAA` par passage, la plus récente en premier. Format : puces, **gras**, `code`, liens https. Les offres ajoutées ou retirées vont dans un bloc ```diff (`+ Titre` pour une ajout, `- Titre` pour un retrait). La dernière section s'affiche dans la cloche de l'application.
+`data/mises-a-jour.md` garde une section `## Mise à jour du JJ/MM/AAAA` par passage, la plus récente en premier. Format : puces, **gras**, `code`, liens https. Les offres ajoutées ou retirées vont dans un bloc ```diff (`+ Titre` pour un ajout, `- Titre` pour un retrait). Sans ajout ni retrait : « Aucune offre ajoutée ni retirée. », sans bloc. Deux passages le même jour : suffixe ` (2e passage)`.
+
+`tests/unit/data.test.js` vérifie ces règles avant chaque commit du workflow, et à chaque push. La dernière section s'affiche dans la cloche de l'application.

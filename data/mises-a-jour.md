@@ -7,48 +7,38 @@ Journal de la recherche : une section par mise à jour, de la plus récente à l
 - **4 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), sans mention d'expiration. Toutes **conservées**, aucune retirée. Salaires inchangés (Epsyl : **35-47 k€**) ; aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).
 - Recherche web ([France Travail](https://candidat.francetravail.fr/offres/recherche), [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-pyrenees-atlantiques)) : l'offre fullstack JS de Bayonne renvoie une erreur **404** et l'offre DevOps de Mont-de-Marsan est hors zone, donc **non ajoutées**.
 
-```diff
-# aucune offre ajoutée ni retirée
-```
+Aucune offre ajoutée ni retirée.
 
 ## Mise à jour du 06/12/2026
 
 - **4 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), sans mention d'expiration. Toutes **conservées**, aucune retirée. Salaires inchangés (Epsyl : **35-47 k€**) ; aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).
 - Recherche web ([France Travail](https://candidat.francetravail.fr/offres/recherche), [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-pyrenees-atlantiques)) : pistes à Bayonne, Anglet et Tarnos non lues ou non datées, donc **non ajoutées**.
 
-```diff
-# aucune offre ajoutée ni retirée
-```
+Aucune offre ajoutée ni retirée.
 
 ## Mise à jour du 01/12/2026
 
 - **4 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), sans mention d'expiration. Toutes **conservées**, aucune retirée. Salaires inchangés (Epsyl : **35-47 k€**) ; aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).
 - Recherche web ([France Travail](https://candidat.francetravail.fr/offres/recherche), [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-pyrenees-atlantiques)) : pistes à Bayonne, Anglet et Tarnos non lues ou non datées, donc **non ajoutées**.
 
-```diff
-# aucune offre ajoutée ni retirée
-```
+Aucune offre ajoutée ni retirée.
 
 ## Mise à jour du 30/11/2026
 
 - **4 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), sans mention d'expiration. Toutes **conservées**, aucune retirée. Salaires inchangés ; aucun salaire écrit pour Hoist Group.
 - Recherche web ([France Travail](https://candidat.francetravail.fr/offres/recherche), [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-pyrenees-atlantiques)) : pistes à Bayonne et Anglet non lues ou non datées, donc **non ajoutées**.
 
-```diff
-# aucune offre ajoutée ni retirée
-```
+Aucune offre ajoutée ni retirée.
 
-## Mise à jour du 27/11/2026
+## Mise à jour du 27/11/2026 (4e passage)
 
 - **4 offres** revérifiées sur hellowork : pages ouvertes, sans mention d'expiration. Toutes **conservées**, aucune retirée.
 - Dates de publication des deux offres Éditeur mobilité corrigées : la page indique **24/11/2026**. Salaires inchangés : **45-50 k€** et **35-42 k€** (Epsyl : **35-47 k€**, brut non précisé). Aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).
 - Recherche web ([France Travail](https://candidat.francetravail.fr/offres/recherche), [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-pyrenees-atlantiques)) : pistes à Bayonne, Anglet et Tarnos non lues ou non datées, donc **non ajoutées**.
 
-```diff
-# aucune offre ajoutée ni retirée
-```
+Aucune offre ajoutée ni retirée.
 
-## Mise à jour du 27/11/2026
+## Mise à jour du 27/11/2026 (3e passage)
 
 - **5 offres** revérifiées. **Retirée** : UPPA/IUT d'Anglet, la page indique « L'offre a été dépubliée, elle n'est donc plus accessible ».
 - **Conservées** (4) : Éditeur mobilité (x2), Epsyl, Hoist Group. Pages hellowork ouvertes, sans mention d'expiration.
@@ -59,17 +49,15 @@ Journal de la recherche : une section par mise à jour, de la plus récente à l
 - Ingénieur d'étude en informatique système et réseaux (UPPA / IUT)
 ```
 
-## Mise à jour du 27/11/2026
+## Mise à jour du 27/11/2026 (2e passage)
 
 - **5 offres** revérifiées (hellowork, choisirleservicepublic) : pages ouvertes, aucune mention explicite d'expiration. Toutes **conservées**, aucune retirée.
 - Salaires déjà renseignés pour 3 offres ; aucun salaire écrit pour UPPA/IUT et Hoist Group.
 - Recherche web : pistes à Pau (Akkodis, ISAGRI, Capgemini) et Anglet (DevOps Cloud en intérim) sans date ni page lue directement, donc **non ajoutées**. Pages des mairies non relues.
 
-```diff
-# aucune offre ajoutée ni retirée
-```
+Aucune offre ajoutée ni retirée.
 
-## Mise à jour du 27/11/2026
+## Mise à jour du 27/11/2026 (1er passage)
 
 - 11 offres revérifiées. Retirées (pages hellowork indiquant « n'est plus disponible ») :
 
@@ -85,31 +73,59 @@ Journal de la recherche : une section par mise à jour, de la plus récente à l
 - Conservées : Éditeur mobilité (x2), Epsyl, UPPA/IUT, Hoist Group (pages ouvertes ; aucun salaire écrit pour UPPA et Hoist).
 - Recherches web (France Travail, Welcome to the Jungle, choisirleservicepublic, emploi-territorial) : aucune nouvelle offre datée et vérifiée en zone. Haut Béarn (administrateur systèmes et réseaux, avis 2025-12) : ancien, non retenu. Urrugne, Saint-Pierre-du-Mont, Bayonne (SIRH) hors zone ou hors profil. Pages des mairies non relues.
 
-## Mise à jour du 21/11/2026
+## Mise à jour du 21/11/2026 (2e passage)
 
-- 13 offres revérifiées. Retirées (page : « n'est plus disponible ») : SCC technicien N2-N3 (hellowork 83432237) et développeur back-end Linux embarqué (hellowork 83950643).
+- 13 offres revérifiées. Retirées (page : « n'est plus disponible ») :
+
+```diff
+- SCC, technicien N2-N3 (hellowork 83432237)
+- Développeur back-end Linux embarqué (hellowork 83950643)
+```
+
 - Salaires ajoutés (écrits dans l'annonce, brut non précisé) : Éditeur mobilité senior 45-50 k€, Éditeur mobilité 35-42 k€, Epsyl 35-47 k€. L'estimation Hellowork de l'offre DevOps 58494005 n'est pas un salaire de l'annonce : omise.
 - Pages en HTTP 410 sans texte (Team.is, Only Networks, Capgemini, Adaxis, Safran/Crit, etc.) conservées : pas de mention explicite d'expiration.
 - Recherches web (France Travail, Welcome to the Jungle, choisirleservicepublic, emploi-collectivites) : pistes vues (Akkodis et ISAGRI à Pau, DevOps Cloud à Anglet, CD Landes technicien informatique) non lues directement, donc non ajoutées. Pages des mairies non relues.
 
-## Mise à jour du 21/11/2026
+## Mise à jour du 21/11/2026 (1er passage)
 
 - 12 offres revérifiées (hellowork, choisirleservicepublic) : aucune mention explicite d'expiration, toutes conservées. Les 6 pages hellowork en HTTP 410 (Team.is, Only Networks, Capgemini Software Engineer, Adaxis, Safran/Crit, Capgemini Java) restent à vérifier à la main.
-- Offres ajoutées (hellowork 58494005, publiée le 31/10/2026, zone Lasseube/Pau). Salaire non indiqué par l'annonce (estimation Hellowork ignorée) :
+- Offre ajoutée (hellowork 58494005, publiée le 31/10/2026, zone Lasseube/Pau). Salaire non indiqué par l'annonce (estimation Hellowork ignorée) :
 
 ```diff
-+ Hoist Group, Ingénieur DevOps à Pau
++ Hoist Group, ingénieur DevOps à Pau
 ```
+
 - Recherche web : Capgemini DevOps-Cloud Pau (hellowork 82018264) déjà « n'est plus disponible » ; France Travail Bayonne (5761920) introuvable (404). Autres offres Pau/Anglet vues dans les résultats mais non lues : non ajoutées. Pages des mairies non relues.
 
 ## Mise à jour du 20/11/2026
 
-- 13 offres revérifiées. Retirée : Capgemini Architecte Cloud DevOps (hellowork 84261072), la page indique « n'est plus disponible ». Les 5 pages hellowork en HTTP 410 sans texte (Team.is, Only Networks, Capgemini Software Engineer, Adaxis, Safran/Crit, Capgemini Java) sont conservées : aucune mention explicite d'expiration. À vérifier à la main.
+- 13 offres revérifiées. Retirée (la page indique « n'est plus disponible ») :
+
+```diff
+- Capgemini, architecte Cloud DevOps (hellowork 84261072)
+```
+
+- Les 6 pages hellowork en HTTP 410 sans texte (Team.is, Only Networks, Capgemini Software Engineer, Adaxis, Safran/Crit, Capgemini Java) sont conservées : aucune mention explicite d'expiration. À vérifier à la main.
 - Offres ouvertes confirmées : Éditeur mobilité (x2), SCC, Epsyl, FEBUS, UPPA/IUT.
 - Recherches web (France Travail, Welcome to the Jungle, choisirleservicepublic) : aucune nouvelle offre datée et vérifiée en zone. Bayonne (administrateur fonctionnel SIRH) vu mais hors profil technique ; Urrugne et Saint-Pierre-du-Mont hors zone. Pages des mairies non relues.
 
 ## Mise à jour du 17/11/2026
 
-- hellowork.com : 13 offres existantes revérifiées ; 8 expirées ou retirées (Bayonne mairie, Team.is, Only Networks, Capgemini Bayonne, Adaxis, Safran/Crit, Capgemini Pau x2) et supprimées.
-- choisirleservicepublic.gouv.fr : UPPA, IUT d'Anglet (ajoutée) ; Lannemezan (hors zone, titulaires uniquement) ; Urrugne (hors zone).
+- hellowork.com : 13 offres existantes revérifiées ; 8 expirées ou retirées, donc supprimées :
+
+```diff
+- Ville de Bayonne
+- Team.is
+- Only Networks
+- Capgemini Bayonne
+- Adaxis
+- Safran/Crit
+- Capgemini Pau (x2)
+```
+
+- choisirleservicepublic.gouv.fr : UPPA, IUT d'Anglet ajoutée (voir ci-dessous) ; Lannemezan (hors zone, titulaires uniquement) ; Urrugne (hors zone).
 - Recherches web (France Travail, Welcome to the Jungle) : aucune offre récente confirmée en zone MACS/Seignanx. Pages mairies non relues cette fois.
+
+```diff
++ UPPA / IUT d'Anglet, ingénieur d'étude systèmes et réseaux
+```

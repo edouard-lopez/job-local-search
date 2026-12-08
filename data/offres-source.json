@@ -8,7 +8,7 @@
     "contrat": "CDI",
     "score_techno": 3,
     "score_libre": 2,
-    "mission": "Éditeur de logiciels pour la mobilité intelligente et la digitalisation des territoires, filiale d'un groupe. Rattaché au lead developer, le poste conçoit, développe, teste et maintient des applications métier, back et front. Il rédige la documentation technique et les tests unitaires et fonctionnels. Il fait du mentorat : revues de code, pair programming, accompagnement des juniors. Il participe aux décisions d'architecture, de sécurité et de performance. 2 jours de télétravail par semaine. 45-50 k€.",
+    "mission": "Éditeur de logiciels pour la mobilité intelligente et la digitalisation des territoires, filiale d'un groupe. Rattaché au lead developer, le poste conçoit, développe, teste et maintient des applications métier, back et front. Il rédige la documentation technique et les tests unitaires et fonctionnels. Il fait du mentorat : revues de code, pair programming, accompagnement des juniors. Il participe aux décisions d'architecture, de sécurité et de performance. 2 jours de télétravail par semaine.",
     "technos": [
       "Java",
       "Spring Boot",
@@ -46,7 +46,7 @@
     "contrat": "CDI",
     "score_techno": 3,
     "score_libre": 2,
-    "mission": "Même éditeur que l'offre senior, pour un profil 3 à 5 ans d'expérience. Le poste développe de nouvelles fonctionnalités back et front sur des applications métier complexes. Il écrit tests et documentation. Il aide à la montée en compétences des juniors et participe aux décisions techniques, avec un développeur référent à ses côtés. 2 jours de télétravail par semaine. 35-42 k€.",
+    "mission": "Même éditeur que l'offre senior, pour un profil 3 à 5 ans d'expérience. Le poste développe de nouvelles fonctionnalités back et front sur des applications métier complexes. Il écrit tests et documentation. Il aide à la montée en compétences des juniors et participe aux décisions techniques, avec un développeur référent à ses côtés. 2 jours de télétravail par semaine.",
     "technos": [
       "Java",
       "Spring Boot",
@@ -76,7 +76,7 @@
     }
   },
   {
-    "zone": "Lasseube (hors limite de trajet)",
+    "zone": "Lasseube",
     "commune": "Pau",
     "entite": "Epsyl (groupe ALCEN)",
     "secteur": "privé",
@@ -109,11 +109,11 @@
     }
   },
   {
-    "zone": "Lasseube (hors limite de trajet)",
+    "zone": "Lasseube",
     "commune": "Pau",
     "entite": "Hoist Group",
     "secteur": "privé",
-    "poste": "Ingénieur DevOps H/F",
+    "poste": "Ingénieur DevOps",
     "contrat": "CDI",
     "score_techno": 3,
     "score_libre": 1,
