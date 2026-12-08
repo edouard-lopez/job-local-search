@@ -5,7 +5,7 @@ Journal de la recherche : une section par mise à jour, de la plus récente à l
 ## Mise à jour du 08/12/2026
 
 - **4 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), sans mention d'expiration. Toutes **conservées**, aucune retirée. Salaires inchangés (Epsyl : **35-47 k€**) ; aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).
-- Recherche web ([France Travail](https://candidat.francetravail.fr/offres/recherche), [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-pyrenees-atlantiques)) : seules pistes non lues ou hors zone (Mont-de-Marsan), donc **non ajoutées**.
+- Recherche web ([France Travail](https://candidat.francetravail.fr/offres/recherche), [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-pyrenees-atlantiques)) : l'offre fullstack JS de Bayonne renvoie une erreur **404** et l'offre DevOps de Mont-de-Marsan est hors zone, donc **non ajoutées**.
 
 ```diff
 # aucune offre ajoutée ni retirée
