@@ -2,6 +2,15 @@
 
 Journal de la recherche : une section par mise à jour, de la plus récente à la plus ancienne.
 
+## Mise à jour du 08/12/2026 (2e passage)
+
+- **4 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), sans mention d'expiration. Toutes **conservées**, aucune retirée. Salaires confirmés dans les annonces (Éditeur mobilité : **45-50 k€** et **35-42 k€**, Epsyl : **35-47 k€**) ; aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).
+- **Orx / MACS / Seignanx / Bayonne / Saint-Pierre-d'Irube** : 1 recherche web (France Travail, hellowork, Indeed), environ **20 résultats** lus en liste. Les fiches France Travail de Saint-Martin-de-Seignanx renvoient **404** : non ajoutées. Pistes à Bayonne et Anglet non datées ou expirées : non ajoutées.
+- **Lasseube (Pau, Oloron)** : aucune nouvelle annonce trouvée dans cette recherche.
+- **Bordeaux** : 1 recherche web (France Travail, [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-gironde)), environ **20 résultats** lus en liste, surtout datés de 2025 ou sans date : aucune annonce ouverte lue, donc **non ajoutées**.
+
+Aucune offre ajoutée ni retirée.
+
 ## Mise à jour du 08/12/2026
 
 - **4 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), sans mention d'expiration. Toutes **conservées**, aucune retirée. Salaires inchangés (Epsyl : **35-47 k€**) ; aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).
