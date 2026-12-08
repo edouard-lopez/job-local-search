@@ -114,5 +114,7 @@
   "offers-age-title": "Dernière mise à jour : $1",
   "bell-button": "Dernière mise à jour des offres",
   "bell-unread": "Dernière mise à jour des offres, non lue",
-  "bell-history": "Tout l'historique des mises à jour"
+  "bell-history": "Tout l'historique des mises à jour",
+  "filter-isochrone": "Zones de trajet",
+  "filter-isochrone-label": "Filtrer par zone de trajet"
 }

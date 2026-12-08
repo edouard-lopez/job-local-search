@@ -4,11 +4,13 @@ import FilterGroup from "../molecules/FilterGroup.vue";
 import { useOffersStore } from "../../stores/offers.js";
 import { isKnown, sortTechnos } from "../../domain/technos.js";
 import { TRIAGE_GROUPS } from "../../domain/triage.js";
+import { ISOCHRONES } from "../../domain/isochrones.js";
 import { t } from "../../i18n/index.js";
 
 const store = useOffersStore();
 const contractOrder = computed(() => Object.keys(store.contractCounts).sort());
 const technoOrder = computed(() => sortTechnos(Object.keys(store.technoCounts)));
+const isochroneOrder = ISOCHRONES.map((i) => i.label);
 </script>
 
 <template>
@@ -17,6 +19,8 @@ const technoOrder = computed(() => sortTechnos(Object.keys(store.technoCounts)))
       :order="contractOrder" :selected="store.contracts" @toggle="store.toggleContract" />
     <FilterGroup :title="t('filter-tech')" :label="t('filter-tech-label')" :counts="store.technoCounts"
       :order="technoOrder" :selected="store.technos" :is-known="isKnown" @toggle="store.toggleTechno" />
+    <FilterGroup :title="t('filter-isochrone')" :label="t('filter-isochrone-label')" :counts="store.isochroneCounts"
+      :order="isochroneOrder" :selected="store.isochrones" @toggle="store.toggleIsochrone" />
     <label class="mt-1 text-xs font-semibold uppercase tracking-wide text-gray-500">
       <input id="filter-hide-lasseube" v-model="store.hideLasseube" name="hide-lasseube" type="checkbox"> {{ t("filter-hide-lasseube") }}
     </label>
