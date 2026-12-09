@@ -2,6 +2,15 @@
 
 Journal de la recherche : une section par mise à jour, de la plus récente à la plus ancienne.
 
+## Mise à jour du 09/12/2026
+
+- **4 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), sans mention d'expiration. Toutes **conservées**, aucune retirée. Salaires confirmés (Éditeur mobilité : **45-50 k€** et **35-42 k€**, Epsyl : **35-47 k€**) ; aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).
+- **Orx / MACS / Seignanx / Bayonne / Saint-Pierre-d'Irube** : 1 recherche web (France Travail, [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-pyrenees-atlantiques), Indeed, hellowork), environ **17 résultats** lus en liste, surtout datés de 2025 : non ajoutées.
+- **Lasseube (Pau, Oloron)** : 1 recherche web (France Travail, hellowork, Indeed, Michael Page), environ **17 résultats** lus en liste. Pistes Oloron (2025), Capgemini, Akkodis et Isagri non ouvertes ou sans détail : non ajoutées.
+- **Bordeaux** : 1 recherche web (France Travail, [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-gironde), Jooble), environ **20 résultats** lus en liste. Deux fiches France Travail (Pessac, Bordeaux) renvoient **404** : non ajoutées.
+
+Aucune offre ajoutée ni retirée.
+
 ## Mise à jour du 08/12/2026 (3e passage)
 
 - **4 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), sans mention d'expiration. Toutes **conservées**, aucune retirée. Salaires confirmés (Éditeur mobilité : **45-50 k€** et **35-42 k€**, Epsyl : **35-47 k€**) ; aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).
