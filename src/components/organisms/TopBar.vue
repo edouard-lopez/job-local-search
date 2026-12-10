@@ -1,7 +1,11 @@
 <script setup>
 import NotificationBell from "./NotificationBell.vue";
 import SyncMenu from "./SyncMenu.vue";
+import OfflineBadge from "../atoms/OfflineBadge.vue";
+import { useOnline } from "../../composables/useOnline.js";
 import { t } from "../../i18n/index.js";
+
+const online = useOnline();
 </script>
 
 <template>
@@ -11,8 +15,9 @@ import { t } from "../../i18n/index.js";
       <p class="text-xs text-gray-500">{{ t("app-subtitle") }}</p>
     </div>
     <div class="flex shrink-0 items-center gap-2">
-    <SyncMenu />
-    <NotificationBell />
+      <OfflineBadge v-if="!online" />
+      <SyncMenu />
+      <NotificationBell />
     </div>
   </header>
 </template>

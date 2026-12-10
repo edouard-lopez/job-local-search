@@ -116,5 +116,10 @@
   "bell-unread": "Dernière mise à jour des offres, non lue",
   "bell-history": "Tout l'historique des mises à jour",
   "filter-isochrone": "Zones de trajet",
-  "filter-isochrone-label": "Filtrer par zone de trajet"
+  "filter-isochrone-label": "Filtrer par zone de trajet",
+  "pwa-update-ready": "Nouvelle version disponible.",
+  "pwa-update-reload": "Recharger",
+  "pwa-update-later": "Plus tard",
+  "pwa-offline": "Hors ligne",
+  "pwa-offline-title": "Pas de réseau : les offres affichées sont la dernière copie enregistrée."
 }
