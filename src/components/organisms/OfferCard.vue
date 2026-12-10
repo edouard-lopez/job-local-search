@@ -1,6 +1,7 @@
 <script setup>
 import { computed } from "vue";
 import IconButton from "../atoms/IconButton.vue";
+import CopyIdButton from "../molecules/CopyIdButton.vue";
 import OfferMetrics from "../molecules/OfferMetrics.vue";
 import TechList from "../molecules/TechList.vue";
 import { safeUrl, shorten } from "../../domain/text.js";
@@ -56,7 +57,8 @@ function onKey(event) {
           · {{ offer.commune }} · {{ offer.secteur }} · <b class="text-gray-700 dark:text-gray-300">{{ offer.contrat }}</b>
         </div>
       </div>
-      <div class="shrink-0">
+      <div class="flex shrink-0 gap-1">
+        <CopyIdButton v-if="dig" :id="offer.id" />
         <IconButton v-if="dig" icon="pen" :href="workflowUrl('generate-application.yml')"
           :title="t('action-cv', offer.id)" :label="t('action-cv-label', offer.poste, offer.id)" />
         <IconButton v-else icon="star" :title="t('action-dig')" :label="t('action-dig-label', offer.poste)" @click="emit('dig')" />

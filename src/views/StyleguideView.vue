@@ -13,6 +13,7 @@ import PeerList from "../components/molecules/PeerList.vue";
 import SyncDiagnostic from "../components/molecules/SyncDiagnostic.vue";
 import MarkdownBlocks from "../components/molecules/MarkdownBlocks.vue";
 import NotificationBell from "../components/organisms/NotificationBell.vue";
+import CopyIdButton from "../components/molecules/CopyIdButton.vue";
 import OffersAge from "../components/molecules/OffersAge.vue";
 import SearchButton from "../components/molecules/SearchButton.vue";
 import UpdateOffersButton from "../components/organisms/UpdateOffersButton.vue";
@@ -61,6 +62,7 @@ const toggle = (v) => (selected.value = selected.value.includes(v) ? selected.va
 
     <section class="space-y-3">
       <h3 class="font-semibold">Molécules</h3>
+      <CopyIdButton :id="42" />
       <FilterGroup title="Technos" label="Exemple de filtre" :counts="{ Docker: 3, Kubernetes: 2, Rust: 1 }"
         :order="['Docker', 'Kubernetes', 'Rust']" :selected="selected" :is-known="isKnown" @toggle="toggle" />
       <OfferMetrics :offer="sample" />

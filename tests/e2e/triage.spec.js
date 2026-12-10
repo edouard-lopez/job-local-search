@@ -15,6 +15,21 @@ test.describe("Tri « À creuser » / « À exclure »", () => {
     await expect(cv).toHaveAccessibleName(new RegExp(`offre n° ${o.id}\\b`));
   });
 
+  test("une offre À creuser a un bouton # id, à gauche du CV, qui copie l'id", async ({ page, context }) => {
+    await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+    const o = nearOffer();
+    const c = card(page, o);
+    await expect(c.getByRole("button", { name: /Copier l'id/ })).toHaveCount(0);
+    await c.getByRole("button", { name: /Marquer .* À creuser/ }).click();
+    const copy = c.getByRole("button", { name: new RegExp(`Copier l'id ${o.id}\\b`) });
+    await expect(copy).toHaveText(`#${o.id}`);
+    const [copyBox, cvBox] = [await copy.boundingBox(), await c.getByRole("link", { name: /Générer un CV/ }).boundingBox()];
+    expect(copyBox.x).toBeLessThan(cvBox.x);
+    await copy.click();
+    expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(String(o.id));
+    await expect(copy).toHaveAttribute("title", "Id copié");
+  });
+
   test("❌ sur une offre À creuser retire seulement le marquage", async ({ page }) => {
     const c = card(page, nearOffer());
     await c.getByRole("button", { name: /Marquer .* À creuser/ }).click();
