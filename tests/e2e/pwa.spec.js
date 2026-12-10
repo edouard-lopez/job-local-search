@@ -27,3 +27,26 @@ test.describe("Appli installable", () => {
     }
   });
 });
+
+test.describe("Hors ligne et mise à jour", () => {
+  test("après une première visite, l'appli s'ouvre hors ligne et le signale", async ({ page, context }) => {
+    await page.goto("/");
+    await page.evaluate(() => navigator.serviceWorker.ready);
+    await page.reload();
+    await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
+    await context.setOffline(true);
+    await page.reload();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Offres informatique autour d'Orx");
+    await expect(page.getByRole("status").filter({ hasText: "Hors ligne" })).toBeVisible();
+    await context.setOffline(false);
+    await expect(page.getByRole("status").filter({ hasText: "Hors ligne" })).toBeHidden();
+  });
+
+  test("le styleguide montre le bandeau de nouvelle version", async ({ page }) => {
+    await page.goto("/#/styleguide");
+    const banner = page.getByTestId("update-banner");
+    await expect(banner).toContainText("Nouvelle version disponible");
+    await expect(banner.getByRole("button", { name: "Recharger" })).toBeVisible();
+    await expect(banner.getByRole("button", { name: "Plus tard" })).toBeVisible();
+  });
+});

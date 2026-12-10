@@ -118,5 +118,10 @@
   "filter-isochrone": "Zones de trajet",
   "filter-isochrone-label": "Filtrer par zone de trajet",
   "action-copy-id": "Copier l'id $1 de l'offre",
-  "action-copy-id-done": "Id copié"
+  "action-copy-id-done": "Id copié",
+  "pwa-update-ready": "Nouvelle version disponible.",
+  "pwa-update-reload": "Recharger",
+  "pwa-update-later": "Plus tard",
+  "pwa-offline": "Hors ligne",
+  "pwa-offline-title": "Pas de réseau : les offres affichées sont la dernière copie enregistrée."
 }

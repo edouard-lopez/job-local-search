@@ -13,6 +13,8 @@ import PeerList from "../components/molecules/PeerList.vue";
 import SyncDiagnostic from "../components/molecules/SyncDiagnostic.vue";
 import MarkdownBlocks from "../components/molecules/MarkdownBlocks.vue";
 import NotificationBell from "../components/organisms/NotificationBell.vue";
+import UpdateBanner from "../components/molecules/UpdateBanner.vue";
+import OfflineBadge from "../components/atoms/OfflineBadge.vue";
 import CopyIdButton from "../components/molecules/CopyIdButton.vue";
 import OffersAge from "../components/molecules/OffersAge.vue";
 import SearchButton from "../components/molecules/SearchButton.vue";
@@ -56,12 +58,14 @@ const toggle = (v) => (selected.value = selected.value.includes(v) ? selected.va
         <IconButton icon="pen" title="Générer un CV" label="Exemple : générer un CV" href="#" />
         <IconButton icon="x" title="Marquer comme exclue" label="Exemple : exclure" />
       </div>
+      <OfflineBadge />
       <p class="text-sm">Synchronisation<StatusMark state="ok" /> · Diagnostic<StatusMark state="ko" /> · Réseau<StatusMark /></p>
       <ul class="flex gap-3"><MetricItem icon="braces" label="Score techno" value="4/5" good /><MetricItem icon="car" label="Voiture" value="~31 min" /></ul>
     </section>
 
     <section class="space-y-3">
       <h3 class="font-semibold">Molécules</h3>
+      <UpdateBanner />
       <CopyIdButton :id="42" />
       <FilterGroup title="Technos" label="Exemple de filtre" :counts="{ Docker: 3, Kubernetes: 2, Rust: 1 }"
         :order="['Docker', 'Kubernetes', 'Rust']" :selected="selected" :is-known="isKnown" @toggle="toggle" />
