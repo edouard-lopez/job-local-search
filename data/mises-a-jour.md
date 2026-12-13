@@ -2,6 +2,17 @@
 
 Journal de la recherche : une section par mise à jour, de la plus récente à la plus ancienne.
 
+## Mise à jour du 13/12/2026
+
+- **4 offres** revérifiées sur hellowork : **3 conservées** (pages ouvertes, bouton « Postuler »), **1 retirée** (page : « Cette offre d'emploi n'est plus disponible »). Salaires inchangés ; aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).
+- **Orx / MACS / Seignanx / Bayonne / Saint-Pierre-d'Irube** : 1 recherche web (France Travail, [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-pyrenees-atlantiques), Indeed, hellowork), environ **18 résultats** lus en liste, surtout datés de 2025 : non ajoutées.
+- **Lasseube (Pau, Oloron)** : 1 recherche web (France Travail, Michael Page, hellowork, Indeed), environ **20 résultats** lus en liste. Rien pour Oloron ; pistes Pau sans détail ni date vérifiable : non ajoutées.
+- **Bordeaux** : 1 recherche web (France Travail, [Welcome to the Jungle](https://www.welcometothejungle.com/fr/pages/emploi-devops-infra-gironde), Jooble), environ **18 résultats** lus en liste. La fiche Fieldbox ouverte est **close** : non ajoutée.
+
+```diff
+- Développeur fullstack Java / JS
+```
+
 ## Mise à jour du 09/12/2026
 
 - **4 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), sans mention d'expiration. Toutes **conservées**, aucune retirée. Salaires confirmés (Éditeur mobilité : **45-50 k€** et **35-42 k€**, Epsyl : **35-47 k€**) ; aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).

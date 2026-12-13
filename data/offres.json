@@ -42,48 +42,6 @@
     "voiture_min": 26
   },
   {
-    "zone": "Bayonne",
-    "commune": "Bayonne (ou Dax)",
-    "entite": "Éditeur anonyme (mobilité intelligente, territoires) via cabinet",
-    "secteur": "privé",
-    "poste": "Développeur fullstack Java / JS",
-    "contrat": "CDI",
-    "score_techno": 3,
-    "score_libre": 2,
-    "mission": "Même éditeur que l'offre senior, pour un profil 3 à 5 ans d'expérience. Le poste développe de nouvelles fonctionnalités back et front sur des applications métier complexes. Il écrit tests et documentation. Il aide à la montée en compétences des juniors et participe aux décisions techniques, avec un développeur référent à ses côtés. 2 jours de télétravail par semaine.",
-    "technos": [
-      "Java",
-      "Spring Boot",
-      "Angular",
-      "React",
-      "Vue.js",
-      "Git",
-      "Jenkins",
-      "Docker",
-      "Kubernetes",
-      "PostgreSQL",
-      "Keycloak",
-      "Linux"
-    ],
-    "lien": "https://www.hellowork.com/fr-fr/emplois/83683036.html",
-    "email": "",
-    "telephone": "",
-    "adresse": "Bayonne ou Dax, adresse non précisée",
-    "lat": 43.4895,
-    "lon": -1.4815,
-    "geo_precision": "centre de Bayonne (site réel inconnu)",
-    "publie": "2026-11-24",
-    "salaire": {
-      "min": 35,
-      "max": 42,
-      "brut": true
-    },
-    "id": 2,
-    "distance_km": 19.8,
-    "velo_min": 59,
-    "voiture_min": 26
-  },
-  {
     "zone": "Lasseube",
     "commune": "Pau",
     "entite": "Epsyl (groupe ALCEN)",
@@ -115,7 +73,7 @@
       "max": 47,
       "brut": false
     },
-    "id": 3,
+    "id": 2,
     "distance_km": 113.5,
     "velo_min": 341,
     "voiture_min": 151
@@ -150,7 +108,7 @@
     "lon": -0.3708,
     "geo_precision": "centre de Pau (site réel inconnu)",
     "publie": "2026-10-31",
-    "id": 4,
+    "id": 3,
     "distance_km": 114.6,
     "velo_min": 344,
     "voiture_min": 153

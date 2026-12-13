@@ -38,44 +38,6 @@
     }
   },
   {
-    "zone": "Bayonne",
-    "commune": "Bayonne (ou Dax)",
-    "entite": "Éditeur anonyme (mobilité intelligente, territoires) via cabinet",
-    "secteur": "privé",
-    "poste": "Développeur fullstack Java / JS",
-    "contrat": "CDI",
-    "score_techno": 3,
-    "score_libre": 2,
-    "mission": "Même éditeur que l'offre senior, pour un profil 3 à 5 ans d'expérience. Le poste développe de nouvelles fonctionnalités back et front sur des applications métier complexes. Il écrit tests et documentation. Il aide à la montée en compétences des juniors et participe aux décisions techniques, avec un développeur référent à ses côtés. 2 jours de télétravail par semaine.",
-    "technos": [
-      "Java",
-      "Spring Boot",
-      "Angular",
-      "React",
-      "Vue.js",
-      "Git",
-      "Jenkins",
-      "Docker",
-      "Kubernetes",
-      "PostgreSQL",
-      "Keycloak",
-      "Linux"
-    ],
-    "lien": "https://www.hellowork.com/fr-fr/emplois/83683036.html",
-    "email": "",
-    "telephone": "",
-    "adresse": "Bayonne ou Dax, adresse non précisée",
-    "lat": 43.4895,
-    "lon": -1.4815,
-    "geo_precision": "centre de Bayonne (site réel inconnu)",
-    "publie": "2026-11-24",
-    "salaire": {
-      "min": 35,
-      "max": 42,
-      "brut": true
-    }
-  },
-  {
     "zone": "Lasseube",
     "commune": "Pau",
     "entite": "Epsyl (groupe ALCEN)",
