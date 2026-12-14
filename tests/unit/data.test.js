@@ -5,14 +5,34 @@ import { parseUpdates } from "../../src/domain/markdown.js";
 /** The rules of SEARCH-CRITERIA.md, checked on the data the search workflow writes. */
 const read = (path) => readFileSync(new URL(`../../${path}`, import.meta.url), "utf8");
 const offers = JSON.parse(read("data/offres-source.json"));
-const ZONES = ["MACS", "Seignanx", "Bayonne", "Saint-Pierre-d'Irube", "Lasseube", "Bordeaux"];
-const CONTRACTS = /^(CDI|CDD|Freelance|Intérim|Alternance|Fonction publique)/;
+const ZONES = ["MACS", "Seignanx", "Bayonne", "Saint-Pierre-d'Irube", "Lasseube", "Bordeaux", "Remote"];
+const CONTRACTS = /^(CDI|CDD|Freelance|Fonction publique)/;
+const REMOTE = ["complet", "hybride-1", "hybride-2", "inconnu"];
+const SALARY_FLOOR = 50;
 const words = (text) => text.split(/\s+/).filter(Boolean).length;
 
 describe.each(offers.map((o) => [o.poste, o]))("offre « %s »", (_title, o) => {
   it("has a real https link", () => expect(o.lien).toMatch(/^https:\/\/\S+$/));
   it("is in a known zone", () => expect(ZONES).toContain(o.zone));
   it("has a known contract type", () => expect(o.contrat).toMatch(CONTRACTS));
+  it("has an accepted remote-work value, when given", () => {
+    if (!("teletravail" in o)) return;
+    expect(REMOTE).toContain(o.teletravail);
+  });
+  it("is fully remote when outside the three zones", () => {
+    if (o.zone === "Remote") expect(o.teletravail).toBe("complet");
+  });
+  it("reaches the salary floor, when a salary is given", () => {
+    if ("salaire" in o) expect(o.salaire.max).toBeGreaterThanOrEqual(SALARY_FLOOR);
+  });
+  it("flags intermediaries with a boolean, when given", () => {
+    if ("intermediaire" in o) expect(typeof o.intermediaire).toBe("boolean");
+  });
+  it("has a profile score between 0 and 5, when given", () => {
+    if (!("score_profil" in o)) return;
+    expect(o.score_profil).toBeGreaterThanOrEqual(0);
+    expect(o.score_profil).toBeLessThanOrEqual(5);
+  });
   it("has scores between 0 and 5", () => {
     expect(o.score_techno).toBeGreaterThanOrEqual(0);
     expect(o.score_techno).toBeLessThanOrEqual(5);

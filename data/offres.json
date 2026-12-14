@@ -44,43 +44,6 @@
   {
     "zone": "Lasseube",
     "commune": "Pau",
-    "entite": "Epsyl (groupe ALCEN)",
-    "secteur": "privé",
-    "poste": "Ingénieur tests logiciels embarqués",
-    "contrat": "CDI",
-    "score_techno": 2,
-    "score_libre": 1,
-    "mission": "Projets avec un grand industriel de la région de Pau. Le poste vérifie un logiciel embarqué critique par tests unitaires (DO-178B DAL A). Il rédige plans, procédures et rapports de tests, et vérifie la couverture des exigences. Il développe aussi du logiciel critique en Ada ou C : spécification, conception, modélisation, tests sur simulateur ou cible, intégration sur calculateur. Il participe à l'intégration système et rédige les procès-verbaux d'essais.",
-    "technos": [
-      "C",
-      "Python",
-      "Ada",
-      "VectorCAST",
-      "RTRT",
-      "SCADE",
-      "DOORS"
-    ],
-    "lien": "https://www.hellowork.com/fr-fr/emplois/78538397.html",
-    "email": "",
-    "telephone": "",
-    "adresse": "Pau (64000), adresse non précisée",
-    "lat": 43.302,
-    "lon": -0.378,
-    "geo_precision": "centre de la commune",
-    "publie": "2026-08-31",
-    "salaire": {
-      "min": 35,
-      "max": 47,
-      "brut": false
-    },
-    "id": 2,
-    "distance_km": 113.5,
-    "velo_min": 341,
-    "voiture_min": 151
-  },
-  {
-    "zone": "Lasseube",
-    "commune": "Pau",
     "entite": "Hoist Group",
     "secteur": "privé",
     "poste": "Ingénieur DevOps",
@@ -108,7 +71,7 @@
     "lon": -0.3708,
     "geo_precision": "centre de Pau (site réel inconnu)",
     "publie": "2026-10-31",
-    "id": 3,
+    "id": 2,
     "distance_km": 114.6,
     "velo_min": 344,
     "voiture_min": 153

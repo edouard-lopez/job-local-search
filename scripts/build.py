@@ -41,9 +41,10 @@ with open(ROOT/"data/offres.csv", "w", newline="", encoding="utf-8") as f:
 
 import re
 crit = (ROOT/"SEARCH-CRITERIA.md").read_text()
-line = re.search(r"Technos maîtrisées\s*:\s*(.+)", crit).group(1)
+# Core and secondary technos are both "known" on the map.
+line = ",".join(m.rstrip(".") for m in re.findall(r"Technos (?:de cœur|secondaires)\s*:\s*(.+)", crit))
 known = []
-for t in line.rstrip(".").split(","):
+for t in line.split(","):
     t = re.sub(r"\(.*?\)", "", t).strip()
     known += [t] + [x.strip() for x in t.split("/") if "/" in t and t != "CI/CD"]
 (ROOT/"data/known-technos.json").write_text(json.dumps(known, ensure_ascii=False, indent=2))

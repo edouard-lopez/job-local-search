@@ -2,6 +2,15 @@
 
 Journal de la recherche : une section par mise à jour, de la plus récente à la plus ancienne.
 
+## Mise à jour du 14/12/2026
+
+- Nouveaux critères : télétravail, postes Staff / Senior et **plancher de 50 k€ brut**.
+- Offre Epsyl retirée : sa fourchette (**35-47 k€**) est sous le plancher.
+
+```diff
+- Ingénieur tests logiciels embarqués
+```
+
 ## Mise à jour du 13/12/2026
 
 - **4 offres** revérifiées sur hellowork : **3 conservées** (pages ouvertes, bouton « Postuler »), **1 retirée** (page : « Cette offre d'emploi n'est plus disponible »). Salaires inchangés ; aucun salaire écrit pour Hoist Group (estimation Hellowork ignorée).

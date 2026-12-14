@@ -7,7 +7,8 @@ export const OFFERS = JSON.parse(readFileSync(new URL("./data/offres.json", impo
 /** Known technos, parsed from SEARCH-CRITERIA.md the same way the build does. */
 const criteria = readFileSync(new URL("../../SEARCH-CRITERIA.md", import.meta.url), "utf8");
 const KNOWN = new Set();
-for (let t of criteria.match(/Technos maîtrisées\s*:\s*(.+)/)[1].replace(/\.$/, "").split(",")) {
+const lists = [...criteria.matchAll(/Technos (?:de cœur|secondaires)\s*:\s*(.+)/g)].map((m) => m[1].replace(/\.$/, ""));
+for (let t of lists.join(",").split(",")) {
   t = t.replace(/\(.*?\)/g, "").trim();
   KNOWN.add(t.toLowerCase());
   if (t.includes("/") && t !== "CI/CD") t.split("/").forEach((x) => KNOWN.add(x.trim().toLowerCase()));
