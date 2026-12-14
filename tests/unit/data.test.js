@@ -9,6 +9,10 @@ const ZONES = ["MACS", "Seignanx", "Bayonne", "Saint-Pierre-d'Irube", "Lasseube"
 const CONTRACTS = /^(CDI|CDD|Freelance|Fonction publique)/;
 const REMOTE = ["complet", "hybride-1", "hybride-2", "inconnu"];
 const SALARY_FLOOR = 50;
+/** Box around the three zones: Orx, Lasseube (Pau, Oloron) and Bordeaux Métropole. */
+const SOUTH_WEST = { lat: [42.5, 45.2], lon: [-2, 0.5] };
+const inSouthWest = ({ lat, lon }) =>
+  lat > SOUTH_WEST.lat[0] && lat < SOUTH_WEST.lat[1] && lon > SOUTH_WEST.lon[0] && lon < SOUTH_WEST.lon[1];
 const words = (text) => text.split(/\s+/).filter(Boolean).length;
 
 describe.each(offers.map((o) => [o.poste, o]))("offre « %s »", (_title, o) => {
@@ -44,12 +48,7 @@ describe.each(offers.map((o) => [o.poste, o]))("offre « %s »", (_title, o) => 
     expect(o.publie).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     expect(Date.parse(o.publie)).toBeLessThanOrEqual(Date.now());
   });
-  it("is located in the south-west", () => {
-    expect(o.lat).toBeGreaterThan(42.5);
-    expect(o.lat).toBeLessThan(44.5);
-    expect(o.lon).toBeGreaterThan(-2);
-    expect(o.lon).toBeLessThan(0.5);
-  });
+  it("is located in the south-west", () => expect(inSouthWest(o)).toBe(true));
   it("has a well-formed salary, when given", () => {
     if (!("salaire" in o)) return;
     expect(Object.keys(o.salaire).sort()).toEqual(["brut", "max", "min"]);
@@ -58,6 +57,17 @@ describe.each(offers.map((o) => [o.poste, o]))("offre « %s »", (_title, o) => 
   });
   it("keeps the salary in its field, not in the mission", () => expect(o.mission).not.toMatch(/k€/));
   it("has a title without the « H/F » mention", () => expect(o.poste).not.toMatch(/\b[HF]\s*\/\s*[HF]\b/));
+});
+
+describe("south-west box", () => {
+  it.each([
+    ["Orx", 43.6, -1.37],
+    ["Oloron-Sainte-Marie", 43.19, -0.61],
+    ["Bordeaux gare Saint-Jean", 44.8378, -0.5792],
+    ["Mérignac", 44.84, -0.65],
+  ])("contains %s", (_name, lat, lon) => expect(inSouthWest({ lat, lon })).toBe(true));
+  it.each([["Paris", 48.86, 2.35], ["Toulouse", 43.6, 1.44]])("excludes %s", (_name, lat, lon) =>
+    expect(inSouthWest({ lat, lon })).toBe(false));
 });
 
 describe("offres-source.json", () => {
