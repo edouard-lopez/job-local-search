@@ -2,6 +2,17 @@
 
 Journal de la recherche : une section par mise à jour, de la plus récente à la plus ancienne.
 
+## Mise à jour du 14/12/2026 (2e passage)
+
+- **2 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), **2 conservées**, aucune retirée. Champs complétés : `teletravail` (**hybride-2** pour l'éditeur mobilité, **inconnu** pour Hoist Group à Pau, noté dans `geo_precision`), `score_profil`, `intermediaire` (cabinet pour l'éditeur).
+- **Remotive** (API) : **12** annonces lues, **0** retenue (aucun poste ciblé).
+- **Remote OK** (API) : **100** annonces lues, **0** retenue (postes ciblés limités à US / Canada / UK, ou hors profil).
+- **We Work Remotely** (RSS, 4 catégories) : annonces lues, **0** retenue. ElevenLabs DevEx (**UK Only**), Mercury SRE (Canada / US), BeyondTrust (Canada / US), Bitwarden (U.S.) : zone non compatible avec la France.
+- **Himalayas** (API) : **20** annonces lues, **0** retenue.
+- **Recherche web** (Bayonne, Pau, télétravail France) : 3 requêtes, environ **60** résultats lus en liste. Pistes Pau (Groupe SII 35-45 k€, Capgemini, Akkodis) : sous le plancher ou sans date vérifiable. Deux fiches Jobgether (Staff Platform Engineer, Senior Platform Engineer DevEx) renvoient **404** : closes. Bordeaux, Free-Work, APEC, France Travail, Jobgether, sources libres et mairies **non relues** à ce passage.
+
+Aucune offre ajoutée ni retirée.
+
 ## Mise à jour du 14/12/2026
 
 - Nouveaux critères : télétravail, postes Staff / Senior et **plancher de 50 k€ brut**.

@@ -35,7 +35,10 @@
       "min": 45,
       "max": 50,
       "brut": true
-    }
+    },
+    "teletravail": "hybride-2",
+    "score_profil": 3,
+    "intermediaire": true
   },
   {
     "zone": "Lasseube",
@@ -65,7 +68,9 @@
     "adresse": "Pau (64), adresse non précisée",
     "lat": 43.2951,
     "lon": -0.3708,
-    "geo_precision": "centre de Pau (site réel inconnu)",
-    "publie": "2026-10-31"
+    "geo_precision": "centre de Pau (site réel inconnu) ; télétravail non précisé dans l'annonce",
+    "publie": "2026-10-31",
+    "teletravail": "inconnu",
+    "score_profil": 2
   }
 ]
