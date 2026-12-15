@@ -80,5 +80,48 @@
     "distance_km": 114.6,
     "velo_min": 344,
     "voiture_min": 153
+  },
+  {
+    "zone": "Remote",
+    "commune": "Télétravail (monde entier)",
+    "entite": "Proofline",
+    "secteur": "privé",
+    "poste": "Founding Staff / Principal Engineer",
+    "contrat": "CDI",
+    "score_techno": 3,
+    "score_libre": 3,
+    "mission": "Proofline développe un agent de production qui relit les pull requests au regard de l'infrastructure où elles seront déployées (par exemple, il suit un changement Terraform jusqu'aux permissions IAM réellement utilisées, puis montre les preuves à l'ingénieur). Le poste fondateur construit l'application SaaS multi-tenant, de la connexion au dépôt et au cloud jusqu'aux revues et à la gestion des accès. Il développe les intégrations Terraform et cloud (AWS, Google Cloud, Azure), améliore la CLI, les SDK Python et TypeScript et les intégrations d'éditeur, fiabilise les évaluations des pipelines de revue, est responsable de la fiabilité, de la performance et des coûts, fixe les standards d'ingénierie et aide à recruter. Plus de 10 ans d'expérience demandés ; Rust non requis. Entreprise 100 % télétravail, outils open source (CLI, SDK, extension) : la candidature passe par une petite pull request. Voyages réguliers à Berlin (rencontres trimestrielles), pas de parrainage de visa : contrat via portage ou employer of record.",
+    "technos": [
+      "Rust",
+      "PostgreSQL",
+      "React",
+      "TypeScript",
+      "Python",
+      "Terraform",
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "GitHub",
+      "Kubernetes"
+    ],
+    "lien": "https://proofline.sh/careers/founding-staff-principal-engineer/",
+    "email": "",
+    "telephone": "",
+    "adresse": "Télétravail, recouvrement horaire Berlin souhaité",
+    "lat": 43.6,
+    "lon": -1.37,
+    "geo_precision": "télétravail",
+    "publie": "2026-12-02",
+    "salaire": {
+      "min": 150,
+      "max": 200,
+      "brut": false
+    },
+    "teletravail": "complet",
+    "score_profil": 4,
+    "id": 3,
+    "distance_km": 0.9,
+    "velo_min": 3,
+    "voiture_min": 1
   }
 ]

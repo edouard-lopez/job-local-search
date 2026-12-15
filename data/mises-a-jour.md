@@ -2,6 +2,21 @@
 
 Journal de la recherche : une section par mise à jour, de la plus récente à la plus ancienne.
 
+## Mise à jour du 15/12/2026
+
+- **2 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), **2 conservées**, aucune retirée. Champs déjà complets.
+- **[Remotive](https://remotive.com)** (API) : **11** annonces lues, **0** retenue (hors profil : support, vente, rédaction).
+- **[Remote OK](https://remoteok.com)** (API) : **100** annonces lues, **0** retenue (postes ciblés limités aux États-Unis).
+- **[We Work Remotely](https://weworkremotely.com)** (RSS, 2 catégories) : environ **50** annonces lues, **0** retenue. Legion Principal DevOps : **États-Unis uniquement** ; Mozilla Staff SWE (Europe) hors postes ciblés.
+- **[Himalayas](https://himalayas.app)** (API) : **20** annonces lues, **0** retenue (hors profil).
+- **[Hacker News « Who is hiring? »](https://news.ycombinator.com/item?id=50716606)** (décembre 2026) : **227** commentaires lus, **1** retenu : Proofline (Staff, télétravail mondial). Rejets : Revieve (zone et salaire non précisés, page de carrières sans l'annonce), PostHog et Coder (Staff / Platform limités aux États-Unis ou Royaume-Uni), autres hors profil.
+- **Recherche web** (télétravail France, Bordeaux, Pau, Bayonne) : 2 requêtes, environ **30** résultats lus en liste. Annonces Bordeaux de 2025 (trop anciennes) ; pistes Paris (Deezer, Joko, Filigran) hors zone ; Mirakl, Staff Platform Engineer Remote France/Spain : détails non lisibles (page d'index ou **403**), non ajoutées. Free-Work, APEC, France Travail, Jobgether, sources libres hors HN et mairies **non relues** à ce passage.
+- Proofline : salaire **150-200 k€** (annonce HN, brut non précisé), publié le `2026-12-02`, contrat via portage ou « employer of record ».
+
+```diff
++ Founding Staff / Principal Engineer
+```
+
 ## Mise à jour du 14/12/2026 (2e passage)
 
 - **2 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), **2 conservées**, aucune retirée. Champs complétés : `teletravail` (**hybride-2** pour l'éditeur mobilité, **inconnu** pour Hoist Group à Pau, noté dans `geo_precision`), `score_profil`, `intermediaire` (cabinet pour l'éditeur).
