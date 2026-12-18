@@ -2,6 +2,18 @@
 
 Journal de la recherche : une section par mise à jour, de la plus récente à la plus ancienne.
 
+## Mise à jour du 18/12/2026
+
+- **3 offres** revérifiées : les pages [hellowork](https://www.hellowork.com/fr-fr/emplois/83683044.html) (éditeur mobilité, publiée le 24/11/2026) et [Hoist Group](https://www.hellowork.com/fr-fr/emplois/58494005.html) (actualisée le 01/12/2026, télétravail non précisé) ne mentionnent aucune expiration ; la page [Proofline](https://proofline.sh/careers/founding-staff-principal-engineer/) répond (**200**). **3 conservées**, aucune retirée. Champs déjà complets.
+- **[Remotive](https://remotive.com)** (API) : **13** annonces lues, **0** retenue (hors profil : support, vente, rédaction, Rails limité à l'Amérique du Nord).
+- **[Remote OK](https://remoteok.com)** (API) : **100** annonces lues, **0** retenue. Kagi Platform Engineer (monde entier, 90-140 k$) : **contrat non précisé**, non ajoutée ; autres postes ciblés limités aux États-Unis, Canada ou UK.
+- **[We Work Remotely](https://weworkremotely.com)** (RSS, 3 catégories) : environ **30** annonces lues, **0** retenue (zones US / UK / Amérique latine, ou hors postes ciblés).
+- **[Himalayas](https://himalayas.app)** (API) : réponse non exploitable à ce passage, **0** annonce lue.
+- **Recherche web** (télétravail France, Bordeaux) : 2 requêtes, environ **40** résultats lus en liste. Joko Platform Software Engineer : **« no longer available »**, close. Autres pistes (Bailly Network, La Collective, Jobgether, Mirakl) : pages en **403**, sans date ni contrat vérifiables, non ajoutées. Bordeaux : annonces de 2025 ou sans date.
+- Free-Work, APEC, France Travail, Jobgether, sources libres hors recherche web et mairies **non relues** à ce passage.
+
+Aucune offre ajoutée ni retirée.
+
 ## Mise à jour du 15/12/2026
 
 - **2 offres** revérifiées sur hellowork : pages ouvertes (bouton « Postuler »), **2 conservées**, aucune retirée. Champs déjà complets.
