@@ -2,6 +2,18 @@
 
 Journal de la recherche : une section par mise à jour, de la plus récente à la plus ancienne.
 
+## Mise à jour du 22/12/2026
+
+- **3 offres** revérifiées : les pages [hellowork](https://www.hellowork.com/fr-fr/emplois/83683044.html) et [Hoist Group](https://www.hellowork.com/fr-fr/emplois/58494005.html) répondent en **403** (non lisibles), la page [Proofline](https://proofline.sh/careers/founding-staff-principal-engineer/) répond (**200**) sans mention d'expiration. **3 conservées**, aucune retirée. Champs déjà complets.
+- **[Remotive](https://remotive.com)** (API) : **13** annonces lues, **0** retenue (hors profil : support, vente, rédaction ; Rails ou WordPress hors cible ; séniorité ou zone).
+- **[Remote OK](https://remoteok.com)** (API) : **99** annonces lues, **0** retenue (postes ciblés limités aux États-Unis, Amérique du Nord ou UK ; GitLab Senior Backend Python AI Platform EMEA : backend IA, hors postes ciblés).
+- **[We Work Remotely](https://weworkremotely.com)** (RSS, 2 catégories) : environ **75** annonces lues, **0** retenue (zones USA / UK / Asie, annonces de plus de 30 jours, ou hors postes ciblés ; Fastly Senior SRE Networks : spécialité réseau, hors profil).
+- **[Himalayas](https://himalayas.app)** (API) : **20** annonces lues, **0** retenue (États-Unis, hors profil).
+- **Recherche web** (télétravail France, Bordeaux, Pau, Bayonne) : 2 requêtes, environ **30** résultats lus en liste. Jobgether Staff Platform Engineer : page en **404**. Didask, Fabriq, Sparteo, Ekimetrics (Paris) : page illisible, sans date, ou hors zone sans télétravail complet vérifiable, non ajoutées. Bordeaux, Pau : annonces de 2025 ou sans date.
+- Free-Work, APEC, France Travail, Jobgether, sources libres, secteur public et mairies **non relus** à ce passage (tableau des mairies inchangé).
+
+Aucune offre ajoutée ni retirée.
+
 ## Mise à jour du 18/12/2026
 
 - **3 offres** revérifiées : les pages [hellowork](https://www.hellowork.com/fr-fr/emplois/83683044.html) (éditeur mobilité, publiée le 24/11/2026) et [Hoist Group](https://www.hellowork.com/fr-fr/emplois/58494005.html) (actualisée le 01/12/2026, télétravail non précisé) ne mentionnent aucune expiration ; la page [Proofline](https://proofline.sh/careers/founding-staff-principal-engineer/) répond (**200**). **3 conservées**, aucune retirée. Champs déjà complets.
